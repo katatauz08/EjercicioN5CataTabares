@@ -1,0 +1,26 @@
+/*
+ * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+ */
+
+package com.mycompany.ejercicioresuelton5;
+
+/**
+ *
+ * @author Catalina
+ */
+public class EjercicioResueltoN5 {
+
+    public static void main(String[] args) {
+        double suma, x, y; //double recibe parte entera y también decimal
+        suma =0;
+        x=20;
+        y = 40;
+        suma= suma + x;
+        x=x+Math.pow(y,2);
+        suma = suma + x/y;
+        System.out.println("El valor de x es: " + x);
+        System.out.println("El valor de y es: " + y);
+        System.out.println("El valor de la suma es: " + suma); //Se concatenan strings con +
+
+    }
+}
